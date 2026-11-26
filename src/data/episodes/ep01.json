@@ -1,0 +1,58 @@
+{
+  "id": "Ep01",
+  "title": "Ninguém compra minha arte",
+  "day": 1,
+  "totalDays": 30,
+  "interactions": {"likes": 0, "comments": 0, "saves": 0, "shares": 0, "followers": 0},
+  "counterDemo": {
+    "steps": [
+      {"at": 25.9, "type": "like"}, {"at": 28.0, "type": "comment"}, {"at": 30.0, "type": "save"},
+      {"at": 32.2, "type": "share"}, {"at": 34.6, "type": "follow"}
+    ],
+    "resetAt": 36.4
+  },
+  "dialogue": [
+    {"speaker": "NARRADOR", "text": "Este é um artista independente. Ele escreve, desenha, compõe músicas e vende sua arte pela internet. Ou, pelo menos, tenta.", "from": 0.5, "to": 7.8},
+    {"speaker": "NARRADOR", "text": "Ele passou semanas divulgando seu trabalho. O resultado? Absolutamente nenhum cliente.", "from": 8.4, "to": 13.3},
+    {"speaker": "PERSONAGEM", "text": "Nem pra perguntar o preço e desaparecer.", "from": 13.7, "to": 16.0},
+    {"speaker": "NARRADOR", "text": "Agora, ele tem 30 dias para transformar sua carreira. Mas existe um pequeno detalhe: vocês controlarão o número de clientes que ele receberá.", "from": 17.0, "to": 24.8},
+    {"speaker": "NARRADOR", "text": "Cada curtida vale um cliente. Cada comentário vale três. Cada salvamento vale cinco. Cada compartilhamento vale dez. E cada novo seguidor vale quinze.", "from": 25.3, "to": 36.0},
+    {"speaker": "PERSONAGEM", "text": "Meu Deus, espero que eu não tenha que trabalhar de madrugada.", "from": 36.7, "to": 39.9},
+    {"speaker": "NARRADOR", "text": "Quantos clientes nosso artista terá amanhã? Isso depende de vocês.", "from": 41.0, "to": 45.8}
+  ],
+  "scenes": [
+    {"id": "apresentacao", "start": 0, "end": 8, "pose": "typing", "characterX": 60, "desk": true, "origin": [420, 1000],
+     "camera": {"from": {"zoom": 1.0, "x": 0, "y": 0}, "to": {"zoom": 1.18, "x": -10, "y": -20}},
+     "keys": [{"at": 0, "expression": "neutral", "lookAt": "screen", "screen": "blank"}, {"at": 6.5, "expression": "worried"}],
+     "board": null, "transition": "none", "narrationFile": null},
+    {"id": "realidade", "start": 8, "end": 16, "pose": "typing", "characterX": 60, "desk": true, "origin": [420, 1000],
+     "camera": {"from": {"zoom": 1.05, "x": 0, "y": 0}, "to": {"zoom": 1.15, "x": 0, "y": -10}},
+     "keys": [{"at": 8, "expression": "sad", "lookAt": "screen", "screen": "whatsapp"}, {"at": 10.5, "screen": "instagram"},
+              {"at": 12.8, "expression": "worried"}, {"at": 13.7, "expression": "deadpan", "lookAt": "camera"}],
+     "board": null, "transition": "wipe", "narrationFile": null},
+    {"id": "desafio", "start": 16, "end": 25, "pose": "writing", "characterX": 40, "desk": false, "origin": [540, 960],
+     "camera": {"from": {"zoom": 1.0, "x": 0, "y": 0}, "to": {"zoom": 1.08, "x": -20, "y": 0}},
+     "keys": [{"at": 16, "expression": "neutral", "lookAt": "up", "pose": "standing"}, {"at": 17, "expression": "smirk", "lookAt": "up", "pose": "writing"},
+              {"at": 21.5, "expression": "happy", "lookAt": "camera", "pose": "standing"}],
+     "board": {"text": "30 DIAS\nPARA VIVER\nDE ARTE.", "from": 17.3, "to": 21.3}, "transition": "wipe", "narrationFile": null},
+    {"id": "regras", "start": 25, "end": 40, "pose": "idle", "characterX": 60, "desk": true, "origin": [420, 1000],
+     "camera": {"from": {"zoom": 1.0, "x": 0, "y": 0}, "to": {"zoom": 1.06, "x": 0, "y": 0}},
+     "keys": [{"at": 25, "expression": "neutral", "lookAt": "up", "screen": "blank"}, {"at": 32.2, "expression": "surprised"},
+              {"at": 36.5, "expression": "worried", "lookAt": "camera"}],
+     "board": {"text": "30 DIAS\nPARA VIVER\nDE ARTE.", "from": 0, "to": 0}, "transition": "wipe", "narrationFile": null},
+    {"id": "encerramento", "start": 40, "end": 50, "pose": "typing", "characterX": 60, "desk": true, "origin": [420, 1000],
+     "camera": {"from": {"zoom": 1.15, "x": 0, "y": -10}, "to": {"zoom": 1.0, "x": 0, "y": 0}},
+     "keys": [{"at": 40, "expression": "neutral", "lookAt": "screen", "screen": "instagram"}, {"at": 44, "expression": "deadpan"}],
+     "board": {"text": "30 DIAS\nPARA VIVER\nDE ARTE.", "from": 0, "to": 0}, "transition": "wipe", "narrationFile": null}
+  ],
+  "sfx": [
+    {"at": 7.8, "file": "audio/sfx/whoosh.wav"}, {"at": 15.8, "file": "audio/sfx/whoosh.wav"},
+    {"at": 24.8, "file": "audio/sfx/whoosh.wav"}, {"at": 39.8, "file": "audio/sfx/whoosh.wav"},
+    {"at": 25.9, "file": "audio/sfx/pop.wav"}, {"at": 28.0, "file": "audio/sfx/pop.wav"}, {"at": 30.0, "file": "audio/sfx/pop.wav"},
+    {"at": 32.2, "file": "audio/sfx/ding.wav"}, {"at": 34.6, "file": "audio/sfx/ding.wav"},
+    {"at": 36.4, "file": "audio/sfx/reset.wav"}, {"at": 46.3, "file": "audio/sfx/ding.wav"}
+  ],
+  "music": null,
+  "endCard": {"at": 46.3, "text": "CONTINUA AMANHÃ..."},
+  "disclaimer": {"from": 41.0, "text": "Os clientes fazem parte de uma história fictícia."}
+}
